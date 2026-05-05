@@ -1,0 +1,16 @@
+public class Context {
+    private Durum durum;
+
+    public Context() {
+        this.durum = new MenuDurumu(); // Menümüzün başladığı durumu ifade eder.
+    }
+
+    public void setState(Durum durum) {
+        this.durum = durum;
+    }
+
+    public void execute() {
+        durum.handle(this);
+    }
+}
+
